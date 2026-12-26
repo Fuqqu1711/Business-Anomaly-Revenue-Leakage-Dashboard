@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="824" viewBox="0 0 1280 824" role="img" font-family="Inter,Arial,DejaVu Sans,sans-serif">
+<title>Discounts and profitability</title><desc>Discounts of 40% or more account for 80.28% of gross loss.</desc>
+<rect x="0" y="0" width="1280.00" height="824" rx="0" fill="#F3F6F9"/>
+<rect x="0" y="0" width="1280.00" height="67" rx="0" fill="#13283E"/>
+<rect x="48" y="34" width="8.00" height="15" rx="1" fill="#5ED3C7"/>
+<rect x="59" y="18" width="8.00" height="31" rx="1" fill="#FFFFFF"/>
+<rect x="70" y="27" width="8.00" height="22" rx="1" fill="#E9B154"/>
+<text x="97.0" y="41.0" font-size="20" font-weight="700" text-anchor="start" fill="#FFFFFF">Furqaan Panwala</text>
+<path d="M 293.00 21.00 L 293.00 46.00" stroke="#6D899D" stroke-width="1"/>
+<text x="317.0" y="40.0" font-size="17" font-weight="400" text-anchor="start" fill="#D3DFEB">Analytics portfolio</text>
+<text x="1232.0" y="40.0" font-size="14" font-weight="700" text-anchor="end" fill="#FFFFFF">CASE STUDY   /   01</text>
+<text x="48.0" y="101.0" font-size="14" font-weight="700" text-anchor="start" fill="#0B7068">ORDER-LINE ANALYSIS   /   2014–2017</text>
+<text x="48.0" y="149.0" font-size="40" font-weight="700" text-anchor="start" fill="#162C43">Discounts and profitability</text>
+<text x="1232.0" y="143.0" font-size="18" font-weight="400" text-anchor="end" fill="#506479">Where should pricing teams review discounts?</text>
+<rect x="48" y="171" width="281.00" height="99" rx="11" fill="#FFFFFF"/>
+<text x="68.0" y="196.0" font-size="15" font-weight="700" text-anchor="start" fill="#506479">Sales lines</text>
+<text x="68.0" y="232.0" font-size="31" font-weight="700" text-anchor="start" fill="#162C43">9,994</text>
+<text x="68.0" y="254.0" font-size="14" font-weight="400" text-anchor="start" fill="#506479">5,009 distinct orders</text>
+<rect x="349" y="171" width="281.00" height="99" rx="11" fill="#FFFFFF"/>
+<rect x="349" y="187" width="4.00" height="67" rx="2.0" fill="#0B7068"/>
+<text x="369.0" y="196.0" font-size="15" font-weight="700" text-anchor="start" fill="#506479">Loss-making lines</text>
+<text x="369.0" y="232.0" font-size="31" font-weight="700" text-anchor="start" fill="#0B7068">1,871</text>
+<text x="369.0" y="254.0" font-size="14" font-weight="400" text-anchor="start" fill="#506479">1,318 affected orders</text>
+<rect x="650" y="171" width="281.00" height="99" rx="11" fill="#FFFFFF"/>
+<text x="670.0" y="196.0" font-size="15" font-weight="700" text-anchor="start" fill="#506479">Loss frequency</text>
+<text x="670.0" y="232.0" font-size="31" font-weight="700" text-anchor="start" fill="#162C43">18.72%</text>
+<text x="670.0" y="254.0" font-size="14" font-weight="400" text-anchor="start" fill="#506479">Share of all lines</text>
+<rect x="951" y="171" width="281.00" height="99" rx="11" fill="#FFFFFF"/>
+<text x="971.0" y="196.0" font-size="15" font-weight="700" text-anchor="start" fill="#506479">Gross loss</text>
+<text x="971.0" y="232.0" font-size="31" font-weight="700" text-anchor="start" fill="#162C43">156,132</text>
+<text x="971.0" y="254.0" font-size="14" font-weight="400" text-anchor="start" fill="#506479">Before profitable lines</text>
+<rect x="48" y="286" width="582.00" height="362" rx="14" fill="#FFFFFF"/>
+<text x="73.0" y="327.0" font-size="23" font-weight="700" text-anchor="start" fill="#162C43">Loss frequency by discount</text>
+<text x="73.0" y="354.0" font-size="16" font-weight="400" text-anchor="start" fill="#506479">Share of lines with negative profit in each band</text>
+<text x="74.0" y="414.6" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">None</text>
+<rect x="235" y="400.6" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<text x="601.0" y="414.6" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">0.00%</text>
+<text x="74.0" y="463.8" font-size="15.0" font-weight="400" text-anchor="start" fill="#162C43">Under 20% (excl. 0)</text>
+<rect x="235" y="449.8" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="235" y="449.8" width="37.97" height="17" rx="4" fill="#0B7068"/>
+<text x="601.0" y="463.8" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">14.38%</text>
+<text x="74.0" y="513.0" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">20% to &lt;40%</text>
+<rect x="235" y="499.0" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="235" y="499.0" width="49.75" height="17" rx="4" fill="#0B7068"/>
+<text x="601.0" y="513.0" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">18.84%</text>
+<text x="74.0" y="562.2" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">40% to &lt;50%</text>
+<rect x="235" y="548.2" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="235" y="548.2" width="232.37" height="17" rx="4" fill="#0B7068"/>
+<text x="601.0" y="562.2" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">88.02%</text>
+<text x="74.0" y="611.4" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">50% or more</text>
+<rect x="235" y="597.4" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="235" y="597.4" width="264.00" height="17" rx="4" fill="#0B7068"/>
+<text x="601.0" y="611.4" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">100.00%</text>
+<rect x="650" y="286" width="582.00" height="362" rx="14" fill="#FFFFFF"/>
+<text x="675.0" y="327.0" font-size="23" font-weight="700" text-anchor="start" fill="#162C43">Largest losses by product</text>
+<text x="675.0" y="354.0" font-size="16" font-weight="400" text-anchor="start" fill="#506479">Gross loss across loss-making lines · source units</text>
+<text x="676.0" y="414.6" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">Binders</text>
+<rect x="837" y="400.6" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="837" y="400.6" width="264.00" height="17" rx="4" fill="#0B7068"/>
+<text x="1203.0" y="414.6" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">38,510.64</text>
+<text x="676.0" y="463.8" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">Tables</text>
+<rect x="837" y="449.8" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="837" y="449.8" width="222.19" height="17" rx="4" fill="#0B7068"/>
+<text x="1203.0" y="463.8" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">32,412.24</text>
+<text x="676.0" y="513.0" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">Machines</text>
+<rect x="837" y="499.0" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="837" y="499.0" width="206.47" height="17" rx="4" fill="#0B7068"/>
+<text x="1203.0" y="513.0" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">30,118.72</text>
+<text x="676.0" y="562.2" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">Bookcases</text>
+<rect x="837" y="548.2" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="837" y="548.2" width="83.31" height="17" rx="4" fill="#0B7068"/>
+<text x="1203.0" y="562.2" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">12,152.30</text>
+<text x="676.0" y="611.4" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">Chairs</text>
+<rect x="837" y="597.4" width="264.00" height="17" rx="4" fill="#E9EEF3"/>
+<rect x="837" y="597.4" width="67.74" height="17" rx="4" fill="#0B7068"/>
+<text x="1203.0" y="611.4" font-size="17" font-weight="700" text-anchor="end" fill="#162C43">9,880.95</text>
+<rect x="48" y="665" width="1184.00" height="97" rx="12" fill="#FFFFFF"/>
+<rect x="48" y="681" width="5.00" height="65" rx="2" fill="#0B7068"/>
+<text x="73.0" y="703.0" font-size="21" font-weight="700" text-anchor="start" fill="#0B7068">Discounts of 40% or more account for 80.28% of gross loss.</text>
+<text x="73.0" y="735.0" font-size="16" font-weight="400" text-anchor="start" fill="#162C43">Review approvals for deep discounts on binders first, then compare margins on similar items with smaller discounts.</text>
+<text x="48.0" y="799.0" font-size="14" font-weight="400" text-anchor="start" fill="#506479">Portfolio sample     /     All regions</text>
+<text x="1232.0" y="799.0" font-size="14" font-weight="700" text-anchor="end" fill="#0B7068">github.com/Fuqqu1711    /    Profitability</text>
+</svg>

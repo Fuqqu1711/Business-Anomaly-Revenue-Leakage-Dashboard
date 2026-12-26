@@ -1,81 +1,47 @@
-# 💰 Financial Performance & Revenue Leakage Analysis
+# Which discounts put margins at risk?
 
-## 📌 Problem Statement  
-The business was experiencing reduced profitability due to untracked revenue leakage and inefficient discounting strategies. There was limited visibility into which products, categories, and regions were contributing to financial losses.
+Discounts of **40% or more** accounted for **80.28% of gross losses**. This retail analysis compares profit across discount bands and identifies the product groups that merit a pricing review.
 
----
+![Loss rates by discount band and gross loss by product group. Binders have the largest gross loss.](Overview.svg)
 
-## 🎯 Business Objective  
-- Identify sources of revenue leakage across products and regions  
-- Analyze the impact of discounts on profitability  
-- Detect high-risk categories and sub-categories  
-- Monitor profit margin performance  
-- Enable data-driven decisions to reduce financial losses  
+[Download interactive dashboard](https://github.com/Fuqqu1711/Business-Anomaly-Revenue-Leakage-Dashboard/raw/refs/heads/main/Dashboard.html) · [Power BI file](Business%20Anomaly%20%26%20Revenue%20Leakage%20Analysis%20Dashboard.pbix) · [SQL analysis](analysis/metrics.sql)
 
----
+Open the downloaded HTML file in a browser to explore the results by region, switch between charts and tables, or export a CSV. The dashboard runs offline and contains only aggregate figures.
 
-## 📊 Dataset  
-- Sales and financial transaction dataset  
-- Includes order-level revenue, discount, category, and regional data  
-- ~[Add Approx Record Count] records  
+## What the data shows
 
----
+| Measure | Result |
+|---|---:|
+| Sales lines across 5,009 orders | 9,994 |
+| Lines with negative profit | 1,871 |
+| Orders with at least one loss-making line | 1,318 |
+| Gross loss before positive profits | 156,131.86 |
+| Net profit across the full file | 286,397.79 |
 
-## 📈 Key KPIs  
-- Total Revenue Leakage: 156K  
-- Profit Margin: -33.31%  
-- Average Leakage per Order: 83.45  
-- Leakage Percentage: 18.72%  
+**18.72%** is the share of sales lines with negative profit (1,871 ÷ 9,994). A single order can contain both profitable and loss-making items. The source flag matches the profit test on every line.
 
----
+## Pricing decision
 
-## 🔍 Key Insights  
+At discounts of 40% or more, 1,113 of 1,139 lines lost money. Binders, tables and machines accounted for the largest gross losses across all discounts. Start with an approval review for deep discounts in those groups. Compare similar products and fulfilment costs before changing pricing.
 
-- High discount levels are the primary driver of revenue leakage, significantly impacting profit margins  
-- Certain sub-categories contribute disproportionately to total losses, indicating pricing or cost inefficiencies  
-- A few regions/states account for the majority of leakage, suggesting localized operational or pricing issues  
-- Negative profit margins highlight that discount strategies are not aligned with profitability goals  
-- Specific categories show consistent leakage trends, indicating structural pricing issues  
+## Method
 
----
+The dashboard compares regions. The SQL checks use the full sample. Gross loss adds the magnitude of negative profits, and net profit includes all lines. Monetary values use the source file’s units.
 
-## 💡 Business Recommendations  
+The two cleaned CSV files in this repository are identical. The analysis reads only `Cleaned.csv` and treats the smaller loss-only export as a subset. Appending the files would double-count records.
 
-- Optimize discount strategies to balance customer acquisition and profitability  
-- Implement pricing controls for high-loss sub-categories  
-- Focus corrective actions on regions with highest leakage contribution  
-- Introduce margin monitoring KPIs for real-time financial tracking  
-- Conduct periodic anomaly detection to prevent future revenue leakage  
+## Reproduce the headline figures
+
+The input is the cleaned 9,994-line sales file. Python reads it using Windows-1252 encoding. The [Python script](analysis/check.py) loads selected fields into a temporary SQLite database in memory. Run it from the repository root with Python 3.10 or later.
+
+~~~sh
+python analysis/check.py
+~~~
+
+## Power BI design
+
+The [report theme](ReportTheme.json) uses the palette and type sizes of the portfolio view. In Power BI Desktop, import it through **View → Themes → Browse for themes**. It sets styling defaults. The interactive HTML view is a separate layout, and the original Power BI file is preserved.
 
 ---
 
-## 🛠 Tools & Technologies  
-- Power BI – Dashboard development  
-- DAX – Financial KPIs and calculations  
-- SQL / Excel – Data preparation  
-
----
-
-## 📊 Dashboard Features  
-- Revenue Leakage Overview  
-- Profit Margin Analysis  
-- Discount Impact Analysis  
-- Category & Sub-Category Loss Breakdown  
-- Geographic Leakage Distribution  
-- Interactive Filters for dynamic analysis  
-
----
-
-## 📂 Repository Contents  
-- `Financial_Revenue_Leakage_Dashboard.pbix` – Power BI dashboard  
-- `Data/` – Dataset files  
-- `Screenshots/` – Dashboard visuals  
-- `README.md` – Documentation  
-
----
-
-## 🧠 Key Learnings  
-- Identified financial inefficiencies using data-driven analysis  
-- Built KPI-driven dashboards for business decision-making  
-- Analyzed discount strategies and their impact on profitability  
-- Transformed raw financial data into actionable insights  
+**Furqaan Panwala** · [Analytics portfolio](https://github.com/Fuqqu1711/Business-Anomaly-Revenue-Leakage-Dashboard/blob/main/PORTFOLIO.md) · [GitHub](https://github.com/Fuqqu1711)
